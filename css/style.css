@@ -12,7 +12,7 @@
   --muted: #6e5a66;
   --line: #e7d9cb;
   --wa: #1f9d55;
-  --display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --display: "Lora", Georgia, serif;
   --body: "Jost", "Segoe UI", system-ui, sans-serif;
   --max: 1180px;
 }
@@ -149,7 +149,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.12; m
 .opt { border: 0; padding: 0; margin: 1.6rem 0; }
 .opt legend, .opt .legend { padding: 0; font-size: .98rem; margin-bottom: .6rem; display: block; }
 .options { display: flex; gap: .6rem; flex-wrap: wrap; }
-.opt-btn { font: 500 .98rem var(--body); padding: .6rem 1.2rem; border: 1.5px solid var(--line); background: var(--paper); border-radius: 4px; cursor: pointer; }
+.opt-btn { font: 500 .98rem var(--body); padding: 0.3rem 1rem; border: 1.5px solid var(--line); background: var(--paper); border-radius: 4px; cursor: pointer; font-size: 14px; }
 .opt-btn:hover { border-color: var(--primary); }
 .opt-btn[aria-pressed="true"] { border-color: var(--primary); background: #f6e6ef; font-weight: 600; }
 .qty { display: inline-flex; align-items: center; border: 1.5px solid var(--line); border-radius: 4px; background: var(--paper); }

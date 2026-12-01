@@ -38,18 +38,18 @@
     </div>
     <div class="info">
       <p class="crumbs"><a href="${listPage}">${listLabel}</a> / ${p.category}</p>
-      <h1>${p.name}</h1>
-      <p class="code">Product code: ${p.code}</p>
-      <p class="price big">${formatPrice(p.price)}</p>
-      <p class="tax">Inclusive of all taxes. Delivery charges are confirmed on WhatsApp.</p>
-      <p class="desc">${p.description}</p>
-
+      
       <fieldset class="opt">
         <legend>Colour: <strong id="colour-label">${colour}</strong></legend>
         <div class="options">
           ${p.colours.map((c, i) => `<button type="button" class="opt-btn" aria-pressed="${i === 0}" data-colour="${c}">${c}</button>`).join("")}
         </div>
       </fieldset>
+      <h1>${p.name}</h1>
+      <p class="code">Product code: ${p.code}</p>
+      <p class="price big">${formatPrice(p.price)}</p>
+      <p class="tax">Inclusive of all taxes. Delivery charges are confirmed on WhatsApp.</p>
+      <p class="desc">${p.description}</p>
 
       <div class="opt">
         <span class="legend">Quantity</span>
