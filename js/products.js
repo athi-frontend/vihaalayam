@@ -32,8 +32,8 @@ const PRODUCTS = [
     name: "Mul Cotton Saree",
     category: "Cotton",
     price: 550,
-    colours: ["Baby Pink", "Olive Green", "Light Blue"],
-    images: ["VHL002-1.jpeg", "VHL002-2.jpeg", "VHL002-3.jpeg"],
+    colours: ["Olive Green"],
+    images: ["VHL002-2.jpeg"],
     description: "A soft, breathable mul cotton saree featuring playful black panda block prints and delicate pallu tassels. Made for effortless daily wear, casual outings, and all-day comfort.",
     details: { Fabric: "Mul Cotton", Length: "5.5 m saree + 0.9 m blouse piece", Work: "Cute Panda", Care: "Dry clean only", Occasion: "Daily Wear" }
   },
