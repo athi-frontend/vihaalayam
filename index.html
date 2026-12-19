@@ -11,28 +11,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script src="js/config.js"></script>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="VIHAALAYAM home"><img src="images/logo.png" alt="VIHAALAYAM"></a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav class="site-nav" id="nav" aria-label="Main">
-      <a href="index.html" aria-current="page">Home</a>
-      <div class="has-sub">
-        <a href="products.html">Collection</a>
-        <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-collection" aria-label="Show collection menu"><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <ul class="submenu" id="sub-collection">
-          <li><a href="products.html">Sarees collection</a></li>
-          <li><a href="nighties.html">Nighties collection</a></li>
-        </ul>
-      </div>
-      <a href="about.html">About us</a>
-      <a href="contact.html">Contact us</a>
-    </nav>
-  </div>
-</header>
+<body data-page="home">
+<script src="js/layout.js" data-part="header"></script>
 <main id="main">
 <section class="hero">
   <div class="wrap">
@@ -41,8 +23,8 @@
       <h1>YOUR STYLE. YOUR SAREE. YOUR STORY. <em>WEAVING TRADITIONS, CELEBRATING YOU.</em></h1>
       <p class="lead">Every saree tells a story. Explore beautiful drapes inspired by tradition, crafted to make your special moments even more memorable.</p>
       <div class="hero-actions">
-        <a class="btn" href="products.html">Explore collection</a>
-        <a class="btn btn-outline" href="contact.html">Contact us</a>
+        <a class="btn" href="products">Explore collection</a>
+        <a class="btn btn-outline" href="contact">Contact us</a>
       </div>
     </div>
     <div class="hero-photo"><img src="images/hero.png" alt="A woman wearing a silver-blue silk saree with woven floral motifs"></div>
@@ -57,14 +39,41 @@
   </ul>
 </div>
 
-<section class="section">
+<section class="search-band" aria-labelledby="find-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2>New in the collection</h2>
-      <p>A few sarees our customers are asking about this week.</p>
+    <h2 id="find-title">Find your perfect drape</h2>
+    <form class="search" id="home-search-form" role="search">
+      <label class="sr-only" for="home-search">Search sarees and nighties by name, product code or colour</label>
+      <span class="search-ico"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+      <input id="home-search" type="search" placeholder="Search sarees &amp; nighties by name, code or colour" autocomplete="off">
+    </form>
+  </div>
+</section>
+
+<section class="section" id="search-results-section" hidden style="padding-top:2.5rem">
+  <div class="wrap">
+    <p id="search-summary" class="meta" aria-live="polite" style="margin:0 0 1.5rem"></p>
+    <div class="grid" id="search-results"></div>
+  </div>
+</section>
+
+<section class="section browse" id="categories-section" aria-labelledby="cat-title">
+  <div class="wrap">
+    <div class="browse-head">
+      <h2 id="cat-title">Our collections</h2>
+      <a class="view-all" href="products">View all</a>
     </div>
-    <div class="grid" id="featured"></div>
-    <p style="margin-top:2.5rem"><a class="btn btn-primary" href="products.html">View all sarees</a></p>
+    <div class="circles" id="category-list"></div>
+  </div>
+</section>
+
+<section class="section browse alt" id="budget-section" aria-labelledby="budget-title">
+  <div class="wrap">
+    <div class="browse-head">
+      <h2 id="budget-title">Shop by budget</h2>
+      <a class="view-all" href="products">View all</a>
+    </div>
+    <div class="circles budget" id="budget-list"></div>
   </div>
 </section>
 
@@ -74,7 +83,7 @@
     <div>
       <h2>Sarees chosen with care</h2>
       <p>VIHAALAYAM began in 2026 with a simple idea: a saree should feel special the moment you unfold it. We pick fabrics, weaves and borders one by one, so what reaches you is something we would wear ourselves.</p>
-      <a class="link-arrow" href="about.html">Read our story</a>
+      <a class="link-arrow" href="about">Read our story</a>
     </div>
   </div>
 </section>
@@ -92,47 +101,12 @@
 <section class="cta-band">
   <h2>Looking for something specific?</h2>
   <p>Tell us the occasion, colour or budget and we will suggest sarees from our collection.</p>
-  <a class="btn" href="https://wa.me/919361887251" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  <a class="btn" href="https://wa.me/919361887251?text=Hello%20VIHAALAYAM%2C%20I%20would%20like%20to%20explore%20your%20sarees%20and%20nighties%20collection.%20Could%20you%20please%20share%20the%20latest%20designs%3F" target="_blank" rel="noopener">Chat on WhatsApp</a>
 </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap foot-grid">
-    <div>
-      <img src="images/logo-footer.png" alt="VIHAALAYAM">
-      <p>Handpicked sarees that bring heritage weaves into everyday and festive wardrobes.</p>
-    </div>
-    <div>
-      <h3>Explore</h3>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="products.html">Sarees collection</a></li>
-        <li><a href="nighties.html">Nighties collection</a></li>
-        <li><a href="about.html">About us</a></li>
-        <li><a href="contact.html">Contact us</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3>Get in touch</h3>
-      <ul>
-        <li><a href="https://wa.me/919361887251" target="_blank" rel="noopener">WhatsApp: +91 93618 87251</a></li>
-        <li><a href="tel:+919361887251">Call: +91 93618 87251</a></li>
-        <li><a href="contact.html">Send us a message</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap copy">© <span data-year>2026</span> VIHAALAYAM. All rights reserved.</div>
-</footer>
-<a class="float-wa" href="https://wa.me/919361887251" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
-  <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.9-.12a16 16 0 0 1-1.72-.64c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1s.77-2.2 1.05-2.5c.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.52.25.6.85 2.07.92 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.17-.32.38-.45.52-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.08 1.32 2.38 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.82 2.02.97.3.15.5.22.57.35.08.12.08.72-.17 1.42Z"/></svg>
-</a>
+<script src="js/layout.js" data-part="footer"></script>
 <script src="js/main.js"></script>
 <script src="js/products.js"></script>
-<script>
-document.getElementById("featured").innerHTML = PRODUCTS.slice(0,4).map(p => `
-  <a class="card" href="product.html?code=${p.code}">
-    <div class="card-img"><img src="${imgPath(p.images[0])}" alt="${p.name}" loading="lazy"></div>
-    <div class="card-body"><h3>${p.name}</h3><p class="meta">${p.category}</p><p class="price">${formatPrice(p.price)}</p></div>
-  </a>`).join("");
-</script>
+<script src="js/home.js"></script>
 </body>
 </html>

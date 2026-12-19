@@ -1,4 +1,23 @@
 /* Shared: mobile menu + footer year */
+
+// Clean URLs (about, contact ...) need a web host. When the site is opened straight from a
+// folder on your computer (file://), add ".html" on click so local testing still works.
+if (location.protocol === "file:") {
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a[href]");
+    if (!a || a.target === "_blank") return;
+    const href = a.getAttribute("href");
+    if (/^([a-z]+:|#)/i.test(href)) return;
+    const [, path, rest] = href.match(/^([^?#]*)(.*)$/);
+    let file = path;
+    if (path === "" || path === "./" || path === "/") file = "index.html";
+    else if (!/\.[a-z0-9]+$/i.test(path)) file = path + ".html";
+    if (file === path) return;
+    e.preventDefault();
+    location.href = file + rest;
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   const btn = document.querySelector(".menu-btn");
   const nav = document.querySelector(".site-nav");

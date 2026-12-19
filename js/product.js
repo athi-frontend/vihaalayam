@@ -7,14 +7,14 @@
   if (!p) {
     root.innerHTML = `<div class="empty"><h1>We couldn't find that saree</h1>
       <p>The link may be old. Browse the collection to find it.</p>
-      <a class="btn" href="products.html">View collection</a></div>`;
+      <a class="btn" href="products">View collection</a></div>`;
     return;
   }
 
   document.title = p.name + " | VIHAALAYAM";
   const isNightie = p.type === "nightie";
-  const noun = isNightie ? "nightee" : "saree";
-  const listPage = isNightie ? "nightees.html" : "products.html";
+  const noun = isNightie ? "nighty" : "saree";
+  const listPage = isNightie ? "nighties" : "products";
   const listLabel = isNightie ? "Nightees collection" : "Sarees collection";
 
   // Which photo belongs to which colour.
