@@ -48,7 +48,7 @@ const PRODUCTS = [
     code: "VHL028",
     name: "Palanquin Motif Soft Silk Saree",
     category: "Soft silk",
-    price: 1700, // TODO: update price
+    price: 2000, 
     colours: ["Purple"],
     images: ["VHL028.jpeg"],
     description: "A lustrous purple soft silk saree detailed with gold zari palanquin motifs, a subtle border, and vibrant green-and-magenta pallu tassels. Ideal for weddings, festive ceremonies, and grand celebrations.",
@@ -58,7 +58,7 @@ const PRODUCTS = [
     code: "VHL023",
     name: "Peacock Zari Soft Silk Saree",
     category: "Soft silk",
-    price: 1700, // TODO: update price
+    price: 2000, 
     colours: ["Rust"],
     images: ["VHL023.jpeg"],
     description: "A rust-toned soft silk saree woven with fine metallic stripes and a contrasting green pallu featuring a rich peacock zari motif. Crafted for festive gatherings, pujas, and traditional occasions.",
@@ -68,7 +68,7 @@ const PRODUCTS = [
     code: "VHL024",
     name: "Paisley Brocade Soft Silk Saree",
     category: "Soft silk",
-    price: 1700, // TODO: update price
+    price: 2000, 
     colours: ["Navy"],
     images: ["VHL024.jpeg"],
     description: "A deep navy soft silk saree adorned with gold zari paisley buttis, an ornate magenta brocade border, and matching tassels. Designed for receptions, weddings, and evening celebrations.",
@@ -78,7 +78,7 @@ const PRODUCTS = [
     code: "VHL025",
     name: "Floral Brocade Soft Silk Saree",
     category: "Soft silk",
-    price: 1700, // TODO: update price
+    price: 2000, 
     colours: ["Olive"],
     images: ["VHL025.jpeg"],
     description: "An olive soft silk saree accented with floral zari motifs, a wide purple brocade border, and layered tassels. Great for family functions, festive wear, and traditional events.",
@@ -88,7 +88,7 @@ const PRODUCTS = [
     code: "VHL026",
     name: "Doli Motif Soft Silk Saree",
     category: "Soft silk",
-    price: 1700, // TODO: update price
+    price: 2000, 
     colours: ["Olive"],
     images: ["VHL026.jpeg"],
     description: "An olive soft silk saree featuring intricate gold zari doli motifs, a magenta zari border, and green-and-magenta tassels. Made for bridal trousseaus, pujas, and festive occasions.",
@@ -98,7 +98,7 @@ const PRODUCTS = [
     code: "VHL027",
     name: "Floral Butti Soft Silk Saree",
     category: "Soft silk",
-    price: 1700, // TODO: update price
+    price: 2000, 
     colours: ["Amber"],
     images: ["VHL027.jpeg"],
     description: "A warm amber soft silk saree finished with delicate floral zari buttis, a detailed magenta border, and matching tassels. Suitable for auspicious ceremonies, weddings, and festive outings.",
@@ -108,7 +108,7 @@ const PRODUCTS = [
     code: "VHL014",
     name: "Kanchi Soft Silk Saree",
     category: "Kanchi Soft silk",
-    price: 2700, // TODO: update price
+    price: 3000, 
     colours: ["Copper Brown"],
     images: ["VHL014.jpeg"],
     description: "A rich copper-brown Kanchi soft silk saree accented with gold zari leaf motifs and a contrasting purple zari border. Designed for festive gatherings, weddings, and traditional celebrations.",
@@ -118,7 +118,7 @@ const PRODUCTS = [
     code: "VHL015",
     name: "Kanchi Soft Silk Saree",
     category: "Kanchi Soft silk",
-    price: 2700, // TODO: update price
+    price: 3000, 
     colours: ["Mauve"],
     images: ["VHL015.jpeg"],
     description: "An elegant mauve Kanchi soft silk saree featuring subtle gold zari motifs and a bold crimson-red paisley zari border. Ideal for family functions, receptions, and festive wear.",
@@ -128,7 +128,7 @@ const PRODUCTS = [
     code: "VHL016",
     name: "Kanchi Soft Silk Saree",
     category: "Kanchi Soft silk",
-    price: 2700, // TODO: update price
+    price: 3000, 
     colours: ["Champagne Gold"],
     images: ["VHL016.jpeg"],
     description: "A luminous champagne-gold Kanchi soft silk saree with floral zari buttis and a striking crimson-red mango-paisley border. Crafted for weddings, pujas, and special occasions.",
@@ -138,7 +138,7 @@ const PRODUCTS = [
     code: "VHL017",
     name: "Kanchi Soft Silk Saree",
     category: "Kanchi Soft silk",
-    price: 2700, // TODO: update price
+    price: 3000, 
     colours: ["Olive Green"],
     images: ["VHL017.jpeg"],
     description: "A textured olive-green Kanchi soft silk saree with subtle vertical weave lines, square zari motifs, and a wide purple temple-inspired zari border. Great for traditional ceremonies and festive outings.",
@@ -148,7 +148,7 @@ const PRODUCTS = [
     code: "VHL018",
     name: "Kanchi Soft Silk Saree",
     category: "Kanchi Soft silk",
-    price: 2700, // TODO: update price
+    price: 3000, 
     colours: ["Jet Black"],
     images: ["VHL018.jpeg"],
     description: "A classic black Kanchi soft silk saree finished with delicate gold tree buttis and a vivid red zari border. Made for evening events, receptions, and timeless festive styling.",
@@ -158,7 +158,7 @@ const PRODUCTS = [
     code: "VHL019",
     name: "Kanchi Soft Silk Saree",
     category: "Kanchi Soft silk",
-    price: 2700, // TODO: update price
+    price: 3000, 
     colours: ["Emerald Green"],
     images: ["VHL019.jpeg"],
     description: "A vibrant emerald-green Kanchi soft silk saree paired with small floral zari buttis and a rich red paisley zari border. Suitable for weddings, pujas, and celebratory gatherings.",
@@ -166,9 +166,9 @@ const PRODUCTS = [
   },
   {
     code: "VHL020",
-    name: "Kanchi Soft Silk Saree",
+    name: "Vegan Kanchi Soft Silk Saree",
     category: "Kanchi Soft silk",
-    price: 2700, // TODO: update price
+    price: 3000, 
     colours: ["Maroon"],
     images: ["VHL020.jpeg"],
     description: "A deep maroon Kanchi soft silk saree adorned with woven floral buttis and a detailed red floral-zari border. Designed for auspicious ceremonies, weddings, and festive occasions.",
@@ -178,7 +178,7 @@ const PRODUCTS = [
     code: "VHL021",
     name: "Kanchi Soft Silk Saree",
     category: "Kanchi Soft silk",
-    price: 2700, // TODO: update price
+    price: 3000, 
     colours: ["Forest Green"],
     images: ["VHL021.jpeg"],
     description: "A traditional forest-green Kanchi soft silk saree featuring classic floral buttis and a dense red-and-gold zari border. Ideal for temple visits, weddings, and family celebrations.",
@@ -188,7 +188,7 @@ const PRODUCTS = [
     code: "VHL022",
     name: "Kanchi Soft Silk Saree",
     category: "Kanchi Soft silk",
-    price: 2700, // TODO: update price
+    price: 3000, 
     colours: ["Antique Olive"],
     images: ["VHL022.jpeg"],
     description: "A monochromatic antique-olive Kanchi soft silk saree with subtle floral motifs and a wide herringbone-patterned gold zari border. Great for understated festive and evening wear.",
@@ -410,11 +410,55 @@ const PRODUCTS = [
     name: "Pure Cotton Piping Neck Nighty",
     category: "Cotton Nighties",
     price: 340,
-   colours: ["Mustard Orange", "Olive Green", "Maroon"],
-    images: ["VHL013-1.jpeg", "VHL013-2.jpeg", "VHL013-3.jpeg"],
+   colours: ["Mustard Orange"],
+    images: ["VHL013-1.jpeg"],
     description: "A soft pure cotton nighty featuring a stylish square-cut yoke with contrast piping, front placket, and comfortable prints. Breathable and gentle on the skin for all-day loungewear and restful sleep.",
     details: { Fabric: "100% Pure Cotton", Length: "XXL (56 & 58 inches length)", Work: "Floral & batik prints with contrast neckline piping", Care: "Machine wash or gentle hand wash", Occasion: "Nightwear, daily home loungewear" }
-  }
+  },
+   {
+    code: "VHL013-2",
+    type: "nightie",
+    name: "Pure Cotton Piping Neck Nighty",
+    category: "Cotton Nighties",
+    price: 340,
+   colours: [ "Olive Green"],
+    images: ["VHL013-2.jpeg"],
+    description: "A soft pure cotton nighty featuring a stylish square-cut yoke with contrast piping, front placket, and comfortable prints. Breathable and gentle on the skin for all-day loungewear and restful sleep.",
+    details: { Fabric: "100% Pure Cotton", Length: "XXL (56 & 58 inches length)", Work: "Floral & batik prints with contrast neckline piping", Care: "Machine wash or gentle hand wash", Occasion: "Nightwear, daily home loungewear" }
+  },
+   {
+    code: "VHL013-3",
+    type: "nightie",
+    name: "Pure Cotton Piping Neck Nighty",
+    category: "Cotton Nighties",
+    price: 340,
+   colours: ["Maroon"],
+    images: ["VHL013-3.jpeg"],
+    description: "A soft pure cotton nighty featuring a stylish square-cut yoke with contrast piping, front placket, and comfortable prints. Breathable and gentle on the skin for all-day loungewear and restful sleep.",
+    details: { Fabric: "100% Pure Cotton", Length: "XXL (56 & 58 inches length)", Work: "Floral & batik prints with contrast neckline piping", Care: "Machine wash or gentle hand wash", Occasion: "Nightwear, daily home loungewear" }
+  },
+  {
+    code: "VHL013-4",
+    type: "nightie",
+    name: "Pure Cotton Zip Neck Nighty",
+    category: "Cotton Nighties",
+    price: 300,
+    colours: ["Magenta"],
+    images: ["VHL013-4.jpeg"],
+    description: "A soft pure cotton zip nighty featuring a convenient front zipper placket, comfortable neck cut, and large floral prints in blush pink and brown. Breathable and gentle on the skin for everyday loungewear and restful sleep.",
+    details: { Fabric: "100% Pure Cotton", Length: "XXL (56 & 58 inches length)", Work: "Front zip placket with floral prints", Care: "Machine wash or gentle hand wash", Occasion: "Nightwear, daily home loungewear" }
+  },
+  {
+    code: "VHL013-5",
+    type: "nightie",
+    name: "Pure Cotton Zip Neck Nighty",
+    category: "Cotton Nighties",
+    price: 300,
+    colours: ["Forest Green"],
+    images: ["VHL013-5.jpeg"],
+    description: "A soft pure cotton zip nighty designed with a practical front zipper placket and all-over red-and-white floral polka prints. Lightweight and easy to wear for home lounging and comfortable nights.",
+    details: { Fabric: "100% Pure Cotton", Length: "XXL (56 & 58 inches length)", Work: "Front zip placket with floral polka prints", Care: "Machine wash or gentle hand wash", Occasion: "Nightwear, daily home loungewear" }
+  },
 ];
 
 const formatPrice = (n) => "₹" + n.toLocaleString("en-IN");
